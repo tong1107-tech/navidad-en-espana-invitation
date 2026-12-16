@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>크리스마스 초대장</title>
+<meta name="claude:search" content="크리스마스 저녁 식사 초대장 페이지. 메뉴 보기 버튼을 누르면 스페인 요리 코스 메뉴판이 나타난다. 아이보리 종이에 네이비 글씨의 클래식한 카드 스타일.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#E8DFCB;--paper:#F8F3E6;--ink:#1F2A4A;--soft:#4A5470;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121726}}
+:root[data-theme="dark"]{--bg:#121726}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);font-family:'Noto Sans KR',sans-serif;color:var(--ink);display:flex;justify-content:center;padding:20px 16px}
+.card{width:100%;max-width:440px;background:var(--paper);padding:14px;box-shadow:0 8px 30px rgba(0,0,0,.18);align-self:flex-start}
+.f1{border:1px solid var(--ink);padding:5px}
+.f2{border:1px solid var(--ink);padding:30px 26px 26px;text-align:center;display:flex;flex-direction:column;align-items:center;min-height:620px}
+.serif{font-family:'Cormorant Garamond',serif}
+.cap{font-size:12px;letter-spacing:.32em;font-weight:600;margin-top:6px}
+h1{margin:14px 0 0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:40px;line-height:1.05}
+.rule{width:44px;height:1px;background:var(--ink);margin:20px 0}
+.soft{color:var(--soft)}
+.btn{font-family:inherit;font-size:15px;font-weight:500;letter-spacing:.08em;color:var(--paper);background:var(--ink);border:0;padding:14px 34px;min-height:48px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);padding:10px 22px;min-height:44px;font-size:13px}
+.view{display:none;flex:1;width:100%;flex-direction:column;align-items:center}
+.view.on{display:flex;animation:in .5s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.dish{margin-bottom:15px}
+.dish .n{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:600}
+.dish .k{font-size:13px;font-weight:700;margin-top:1px}
+.dish .d{font-size:11.5px;color:var(--soft);margin-top:2px}
+.foot{margin-top:auto;width:100%;padding-top:10px}
+.note{margin-top:10px;padding-top:8px;border-top:1px solid var(--ink);font-size:10px;color:var(--soft);line-height:1.5}
+</style>
+</head>
+<body>
+<main class="card"><div class="f1"><div class="f2">
+
+<section id="invite" class="view on">
+<svg width="40" height="40" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M18 3v30M3 18h30M7.5 7.5l21 21M28.5 7.5l-21 21"/><circle cx="18" cy="18" r="4" fill="var(--paper)"/></svg>
+<div class="cap serif">YOU ARE INVITED</div>
+<h1>Navidad<br>en España</h1>
+<div class="rule"></div>
+<div style="font-size:15px;font-weight:500">효정님에게</div>
+<p class="soft" style="font-size:13px;line-height:1.8;margin:12px 0 0">크리스마스 저녁,<br>당신을 위해 스페인의 맛을 차렸어요.</p>
+<div class="rule"></div>
+<div class="serif" style="font-size:22px;font-weight:600">2026. 12. 25</div>
+<div style="margin-top:auto;padding-top:28px"><button class="btn" id="open">메뉴 보기</button></div>
+</section>
+
+<section id="menu" class="view" style="text-align:center">
+<div class="cap serif" style="margin-top:0">CHRISTMAS DINNER</div>
+<h2 style="margin:12px 0 0;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;line-height:1.05">Navidad en España</h2>
+<div style="margin-top:8px;font-size:13px;font-weight:500">스페인의 맛으로 채우는 크리스마스 이브</div>
+<div class="rule" style="margin:16px 0 16px"></div>
+<div class="dish"><div class="n">Gambas al Ajillo</div><div class="k">감바스 알 아히요</div><div class="d">마늘 향 가득한 올리브오일에 지글지글 익힌 새우</div></div>
+<div class="dish"><div class="n">Arroz Negro</div><div class="k">먹물 빠에야</div><div class="d">오징어 먹물로 깊은 바다의 풍미를 담은 스페인식 쌀 요리</div></div>
+<div class="dish"><div class="n">Berenjenas con Miel</div><div class="k">베렌헤나스 콘 미엘</div><div class="d">바삭하게 튀긴 가지 위에 꿀을 듬뿍</div></div>
+<div class="dish"><div class="n">Tortilla de Patatas</div><div class="k">또르띠야 데 빠따따</div><div class="d">감자와 달걀로 부드럽게 부쳐낸 스페인식 오믈렛</div></div>
+<div class="dish"><div class="n">Lasagna</div><div class="k">라자냐</div><div class="d">겹겹이 쌓아 오븐에서 노릇하게 구운 치즈 파스타</div></div>
+<div class="foot">
+<div class="serif" style="font-style:italic;font-size:20px">¡Feliz Navidad!</div>
+<div style="margin-top:2px;font-size:11px;letter-spacing:.12em">2026. 12. 25</div>
+<div class="note">알레르기 유발 식재료: 새우, 오징어, 밀, 달걀, 우유 · 알레르기가 있다면 미리 알려주세요.</div>
+<button class="btn ghost" id="back" style="margin-top:14px">← 초대장으로</button>
+</div>
+</section>
+
+</div></div></main>
+<script>
+var inv=document.getElementById('invite'),men=document.getElementById('menu');
+function show(a,b){a.classList.remove('on');b.classList.add('on');window.scrollTo(0,0)}
+document.getElementById('open').onclick=function(){show(inv,men)};
+document.getElementById('back').onclick=function(){show(men,inv)};
+</script>
+</body>
+</html>
